@@ -1,0 +1,32 @@
+#homepage-container.container{
+    height: 100vh;
+}
+
+.head-text {
+    font-size: var(--rem-2);
+}
+
+#homepage {
+    --bs-success-rgb: var(--border-green-rgb);
+    --bs-bg-opacity: 0.5;
+}
+
+.button-label {
+    font-size: var(--rem-75);
+    color: var(--selection-black);
+    opacity: 0.8;
+}
+
+#homepage .btn-primary {
+    --bs-btn-bg: var(--border-green);
+    --bs-btn-border-color: var(--border-green);
+    --bs-btn-hover-bg: var(--button-hover-color);
+    --bs-btn-hover-border-color: var(--button-hover-color);
+    --bs-btn-active-bg: var(--button-active-green);
+    --bs-btn-active-border-color: var(--button-active-green);
+    transition: all 0.2s;
+}
+
+#homepage .btn-primary:hover{
+    transform: translateX(1px) translateY(-1px);
+}

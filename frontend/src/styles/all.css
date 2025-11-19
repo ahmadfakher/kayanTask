@@ -1,0 +1,48 @@
+@font-face {
+    font-family: MerriweatherSans;
+    src: url("../webfonts/MerriweatherSans.woff2") format("woff2"),
+    url("../webfonts/MerriweatherSans.woff") format("woff"),
+    url("../webfonts/MerriweatherSans.ttf") format("ttf");
+}
+
+:root{
+    --sec-font: MerriweatherSans, sans-serif;
+    --selection-green: #33b943;
+    --selection-black: #36454F;
+    --bg-green: #9ed7a5;
+    --bg-green-rgb: 158, 215, 165;
+    --border-green: #4c9254;
+    --border-green-rgb: 92, 169, 101;
+    --button-hover-color: #5ca965;
+    --button-active-green: #3a8d44;
+    --button-light-color: #dcdaf7;
+    --visit-card-color: rgba(103, 190, 217, 0.3);
+    --inner-visit-card-color: rgba(103, 190, 217, 0.5);
+    --rem-half: 0.5rem;
+    --rem-75: 0.75rem;
+    --rem-875: 0.875rem;
+    --rem-1: 1rem;
+    --rem-15: 1.5rem;
+    --rem-2: 2rem;
+}
+
+.web-font {
+    font-family: var(--sec-font), sans-serif;
+}
+
+*::selection{
+    background-color: var(--selection-green);
+    color: var(--selection-black);
+}
+
+@media(min-width: 576px) {
+    html{
+        font-size: 19px;
+    }
+}
+
+@media(min-width: 768px) {
+    html{
+        font-size: 22px;
+    }
+}

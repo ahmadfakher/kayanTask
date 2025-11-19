@@ -1,0 +1,24 @@
+.return-button{
+    font-size: var(--rem-875);
+}
+
+.visit-card{
+    background-color: var(--visit-card-color);
+}
+
+.visit-card .visit-id{
+    font-size: var(--rem-half);
+}
+
+.visit-card .names{
+    font-size: var(--rem-875);
+}
+
+.visit-card .inner-content{
+    font-size: var(--rem-875);
+    background-color: var(--inner-visit-card-color);
+}
+
+.visit-card .field-label{
+    font-size: var(--rem-875);
+}

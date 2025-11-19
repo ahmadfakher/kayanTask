@@ -1,0 +1,34 @@
+#login-container.container{
+    height: 100vh;
+}
+
+.login-card{
+    background-color: var(--bg-green);
+}
+
+#login-container h1{
+    height: fit-content;
+}
+
+#login-container .btn-primary {
+    --bs-btn-bg: var(--border-green);
+    --bs-btn-border-color: var(--border-green);
+    --bs-btn-hover-bg: var(--button-hover-color);
+    --bs-btn-hover-border-color: var(--button-hover-color);
+    --bs-btn-active-bg: var(--button-active-green);
+    --bs-btn-active-border-color: var(--button-active-green);
+    transition: all 0.2s;
+}
+
+#login-container .btn-primary:hover{
+    transform: translateX(1px) translateY(-1px);
+}
+
+#login-container input,
+#login-container select{
+    font-size: var(--rem-875);
+}
+
+#login-container .back-to-home{
+    font-size: var(--rem-75);
+}
